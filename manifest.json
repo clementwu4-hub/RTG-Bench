@@ -19,7 +19,8 @@
   "release": false,
   "sha256": {
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
-    "README.md": "7af07295174ca15313bd0da6c8dbdab001e6f138107f600681830ac6098dba7f",
+    "LICENSE": "1e4cf31f8f7a5f23ad995caf067b7b205b302a1e3492c4a12f69499997863682",
+    "README.md": "3f6b4a57aa0d066678c97e18319492d89237d4decee3b908f6c82c34764fb9f9",
     "arena/README.md": "36cdd5bf0a81cc1fb8b2665dff9e22e5f2cdc0a95fe21003a780b04b7da2d63c",
     "arena/compare.py": "78c2f1c7b9e77b2bf119e4b2e71d75222cb00d1d16aaaffb1acf2ba6913d65a7",
     "arena/engine.py": "b7fbf208ce3b76b54149057ba7411a7bf773d1c2aea39105511061304b488f61",

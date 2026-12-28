@@ -2,7 +2,7 @@
 
 **A correct rule can miss its deadline. A wrong rule can still win a play.** Explore both effects with a small Boolean rule scorer and a simulated 2v2 capture game.
 
-Prepared by Junming Wu. Local development preview. The repository candidate has no attached license yet.
+Prepared by Junming Wu. Developer preview. Released under the [MIT License](LICENSE).
 
 ## Run in under a minute
 
