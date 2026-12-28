@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fbd86520a06d3601",
+    "text": "Inputs d and e. Condition: two active. Invert if f is active."
+  },
+  {
+    "id": "6e8f3e68de4c3bb2",
+    "text": "Inputs g and h. Condition: two active. Invert if a is active."
+  },
+  {
+    "id": "38e3ce095074b561",
+    "text": "Inputs b and e. Condition: any active. Invert if d is active."
+  },
+  {
+    "id": "3487eeac3acdac3c",
+    "text": "Inputs g and h. Condition: exactly one. Invert if a is active."
+  },
+  {
+    "id": "51ee03734bb0f43e",
+    "text": "Inputs a and b. Condition: exactly one. Invert if c is active."
+  },
+  {
+    "id": "5a912df89e88e90f",
+    "text": "Inputs d and e. Condition: any active. Invert if f is active."
+  },
+  {
+    "id": "d0d251aec2780733",
+    "text": "Inputs a and b. Condition: both. Invert if c is active."
+  },
+  {
+    "id": "7430aae65b74445a",
+    "text": "Inputs d and e. Condition: exactly one. Invert if f is active."
+  },
+  {
+    "id": "1fc7f4bed3e63e48",
+    "text": "Inputs a and b. Condition: two active. Invert if c is active."
+  },
+  {
+    "id": "21cf8a7bdd658779",
+    "text": "Inputs d and e. Condition: at least one. Invert if f is active."
+  },
+  {
+    "id": "f3b837a9ce0aea70",
+    "text": "Inputs b and e. Condition: exactly one. Invert if d is active."
+  },
+  {
+    "id": "a57ec6899d5cc2ce",
+    "text": "Inputs g and h. Condition: a single active. Invert if a is active."
+  },
+  {
+    "id": "929bedbfb196d3e3",
+    "text": "Inputs b and e. Condition: both. Invert if d is active."
+  },
+  {
+    "id": "8608d6bb0bed5c41",
+    "text": "Inputs b and e. Condition: two active. Invert if d is active."
+  },
+  {
+    "id": "8eac0ca15f0ce7a3",
+    "text": "Inputs a and b. Condition: any active. Invert if c is active."
+  },
+  {
+    "id": "babe1018921cd2f8",
+    "text": "Inputs a and b. Condition: at least one. Invert if c is active."
+  },
+  {
+    "id": "31894ccc5a6b24f5",
+    "text": "Inputs b and e. Condition: at least one. Invert if d is active."
+  },
+  {
+    "id": "e6c51aa2ab79ce47",
+    "text": "Inputs b and e. Condition: a single active. Invert if d is active."
+  },
+  {
+    "id": "c9358d835506e2a7",
+    "text": "Inputs d and e. Condition: both. Invert if f is active."
+  },
+  {
+    "id": "7bc2ed1ae39e9eb9",
+    "text": "Inputs g and h. Condition: at least one. Invert if a is active."
+  },
+  {
+    "id": "c6f16620b3395b19",
+    "text": "Inputs g and h. Condition: any active. Invert if a is active."
+  },
+  {
+    "id": "dee31ce72ddb9452",
+    "text": "Inputs a and b. Condition: a single active. Invert if c is active."
+  },
+  {
+    "id": "e73bfb4e8faf044f",
+    "text": "Inputs g and h. Condition: both. Invert if a is active."
+  },
+  {
+    "id": "92a571dc709730a7",
+    "text": "Inputs d and e. Condition: a single active. Invert if f is active."
+  }
+]

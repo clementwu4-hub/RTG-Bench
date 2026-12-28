@@ -1,0 +1,98 @@
+{
+  "dictionary": {
+    "clock": "replay",
+    "complete_triplets": 8,
+    "dispatched": 24,
+    "exact": 24,
+    "flips": 0,
+    "latency_ns": {
+      "50": 99000000,
+      "95": 149000000,
+      "99": 149000000
+    },
+    "loss_pp": 0.0,
+    "n": 24,
+    "rewrite": 12,
+    "seen": 12,
+    "timely": {
+      "100": 12,
+      "150": 24,
+      "200": 24,
+      "50": 6
+    },
+    "valid": 24,
+    "valid_pairs": 12
+  },
+  "fallback": {
+    "clock": "replay",
+    "complete_triplets": 4,
+    "dispatched": 24,
+    "exact": 16,
+    "flips": 8,
+    "latency_ns": {
+      "50": 99000000,
+      "95": 149000000,
+      "99": 149000000
+    },
+    "loss_pp": 66.66666666666667,
+    "n": 24,
+    "rewrite": 4,
+    "seen": 12,
+    "timely": {
+      "100": 8,
+      "150": 16,
+      "200": 16,
+      "50": 4
+    },
+    "valid": 24,
+    "valid_pairs": 12
+  },
+  "fixed_or": {
+    "clock": "replay",
+    "complete_triplets": 0,
+    "dispatched": 24,
+    "exact": 8,
+    "flips": 0,
+    "latency_ns": {
+      "50": 99000000,
+      "95": 149000000,
+      "99": 149000000
+    },
+    "loss_pp": 0.0,
+    "n": 24,
+    "rewrite": 4,
+    "seen": 4,
+    "timely": {
+      "100": 4,
+      "150": 8,
+      "200": 8,
+      "50": 2
+    },
+    "valid": 24,
+    "valid_pairs": 12
+  },
+  "seen_only": {
+    "clock": "replay",
+    "complete_triplets": 4,
+    "dispatched": 24,
+    "exact": 12,
+    "flips": 0,
+    "latency_ns": {
+      "50": 99000000,
+      "95": 149000000,
+      "99": 149000000
+    },
+    "loss_pp": 100.0,
+    "n": 24,
+    "rewrite": 0,
+    "seen": 12,
+    "timely": {
+      "100": 6,
+      "150": 12,
+      "200": 12,
+      "50": 3
+    },
+    "valid": 12,
+    "valid_pairs": 0
+  }
+}
